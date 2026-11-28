@@ -35,8 +35,10 @@
 
 ## 安装
 
+固定装 v1.0.1 这个版本（tag 指向的提交不会变）：
+
 ```bash
-git clone https://github.com/garycaogan/gary-pixel-diary.git
+git clone --branch v1.0.1 --depth 1 https://github.com/garycaogan/gary-pixel-diary.git
 ```
 
 ```bash
@@ -53,7 +55,7 @@ cd gary-pixel-diary && python3 -m venv .venv && .venv/bin/pip install -e .
 .venv/bin/python -m pixel_diary build episodes/demo/day0.json --out work/demo --render out/demo.mp4
 ```
 
-第一次渲染时 HyperFrames 会自动安装，之后每条一到两分钟。
+第一次渲染时用 `npx` 从 npm 官方仓库装 HyperFrames（[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)），版本固定在 0.8.181，写在 `pixel_diary/build.py` 的 `HF_VERSION`；之后每条一到两分钟。
 
 ## 做自己的角色
 
@@ -70,6 +72,8 @@ cd gary-pixel-diary && python3 -m venv .venv && .venv/bin/pip install -e .
 ## 用 skill
 
 把 `skill/pixel-diary` 复制到 `~/.claude/skills/`，然后在 Claude Code 里说“复刻这条视频”，或者“用像素日记做下一集”。
+
+复刻只处理你自己的、或者作者同意你用的视频和素材：原片、截图只在本机拆结构和质检，做完删掉，不放进成片、不上传、不转发；角色立绘用你自己的草稿。细则在 `skill/pixel-diary/SKILL.md`「素材和授权」。
 
 ## 写分集
 

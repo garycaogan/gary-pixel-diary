@@ -3,7 +3,7 @@
 ## 1. 抽帧自己看
 
 ```bash
-cd work/xxx && npx hyperframes snapshot --at 0,3,12,30,45,60 --no-end --describe false -o ../../snap
+cd work/xxx && npx --yes hyperframes@0.8.181 snapshot --at 0,3,12,30,45,60 --no-end --describe false -o ../../snap
 ```
 
 逐张看下面这些：
